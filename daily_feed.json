@@ -1092,10 +1092,10 @@
  "collector_version": "1.0.0",
  "dictionary": {
   "manifest": "dictionary/manifest.json",
-  "version": "2026-12-22"
+  "version": "2026-12-23"
  },
- "full_refresh": true,
- "generated_at": "2026-12-22T22:22:29Z",
+ "full_refresh": false,
+ "generated_at": "2026-12-23T00:54:45Z",
  "other_works": {
   "status": "ok",
   "themes": [
@@ -1176,7 +1176,7 @@
  "schema_version": 1,
  "yt_trends": {
   "error": null,
-  "fetched_at": "2026-12-22T22:22:29Z",
+  "fetched_at": "2026-12-23T00:54:45Z",
   "items": [],
   "status": "disabled"
  }
