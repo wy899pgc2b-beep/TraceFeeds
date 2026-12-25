@@ -5,7 +5,1154 @@
    "year": 2026
   },
   "status": "ok",
-  "themes": [],
+  "themes": [
+   {
+    "anilist_id": 195604,
+    "artist_raw": "ワニマ",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "消えない理由",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/BlackCloverS2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 195604,
+    "artist_raw": "ONE OR EIGHT",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "Yellow Brick Road",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/BlackCloverS2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 205909,
+    "artist_raw": "iri",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Period",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/HotaruNoYomeiri-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 205909,
+    "artist_raw": "TOOBOE",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "夢心地",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/HotaruNoYomeiri-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 191656,
+    "artist_raw": "三月のパンタシア",
+    "episodes": "1-3, 5-6, 7-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "風の中は走るっきゃないっ!",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NamaAnaru-OP1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NamaAnaru-OP1v2.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 191656,
+    "artist_raw": "ナナヲアカリ",
+    "episodes": "1-3, 4-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ぴ",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NamaAnaru-ED1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NamaAnaru-ED1v2.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 189123,
+    "artist_raw": "aiko",
+    "episodes": "1-7, 8, 9-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "あなたの花の色",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/AoNoHakoS2-OP1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/AoNoHakoS2-OP1v2.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/AoNoHakoS2-OP1v3.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 189123,
+    "artist_raw": "エルスウェア紀行",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "blue in",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/AoNoHakoS2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213805,
+    "artist_raw": "THE BEAT GARDEN",
+    "episodes": "2-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "エスコート",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213805,
+    "artist_raw": "Superfly",
+    "episodes": "1-9, 10, 11",
+    "role": "ED",
+    "sequence": 1,
+    "title": "花蔭",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-ED1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-ED1v2.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-ED1v3.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 178083,
+    "artist_raw": "JO1",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "IGNITE",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/TokyoRevengersS4-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 178083,
+    "artist_raw": "go!go!vanillas",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "トリックスター",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/TokyoRevengersS4-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 172192,
+    "artist_raw": "FLOW",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Sorrow",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KikanshaNoMahouS2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 172192,
+    "artist_raw": "krage",
+    "episodes": "2-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "Everlasting",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KikanshaNoMahouS2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 206949,
+    "artist_raw": "角巻わため",
+    "episodes": "1-2, 4-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "リスポーン!!",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NiaListon-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 206949,
+    "artist_raw": "井上ほの花, 内田真礼",
+    "episodes": "3",
+    "role": "OP",
+    "sequence": 2,
+    "title": "Deux Livres",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NiaListon-OP2.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 206949,
+    "artist_raw": "魔法映像ひろめ隊",
+    "episodes": "2, 5, 8-9, 3, 6-7, 4, 10",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ときめきアン・ドゥ・トロワ♪",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NiaListon-ED1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NiaListon-ED1v2.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/NiaListon-ED1v3.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 186541,
+    "artist_raw": "FLOW",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "UNSTOPPABLE",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Saikyosoubi-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 186541,
+    "artist_raw": "ASTERISM",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "MY WAY",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Saikyosoubi-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 206814,
+    "artist_raw": "メガテラ・ゼロ",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "オノガミ",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DragonBallSuperBeerus-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 206814,
+    "artist_raw": "ビッケブランカ",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "完璧のペキ",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DragonBallSuperBeerus-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 205896,
+    "artist_raw": "310",
+    "episodes": "2-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "未来の足跡",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZeroBelievers-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 205896,
+    "artist_raw": "Suupeas",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "Fall in Dream",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZeroBelievers-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 152677,
+    "artist_raw": "心梅",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "この心臓に花束を",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/TanteiWaMouShindeiruS2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 152677,
+    "artist_raw": "カグラナナ",
+    "episodes": "2-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "白昼夢",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/TanteiWaMouShindeiruS2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 211778,
+    "artist_raw": "HoneyWorks",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "(影響力∞アイドル",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/SekaMajo-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 211778,
+    "artist_raw": "ロクデナシ",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "星を巡る",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/SekaMajo-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 204011,
+    "artist_raw": "CLAN QUEEN",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "WARNING!!",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Psyren-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 204011,
+    "artist_raw": "Who-ya Extended",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ICARUS",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Psyren-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 212503,
+    "artist_raw": "AYAME, Sizuk",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Diamond Dust",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/HyoukenS2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 212503,
+    "artist_raw": "内田真礼",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "COMPRESSION :["
+   },
+   {
+    "anilist_id": 195571,
+    "artist_raw": "MAN WITH A MISSION",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Firestarter",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ShuiroNoKamen-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 195571,
+    "artist_raw": "yutori",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "声",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ShuiroNoKamen-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 186742,
+    "artist_raw": "East Of Eden",
+    "episodes": "2-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Ghost Sequence",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ToaruAnbuNoItem-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 186742,
+    "artist_raw": "岸田教団＆THE明星ロケッツ",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "原子崩し",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ToaruAnbuNoItem-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 176314,
+    "artist_raw": "MADKID",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Unbroken",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/SasakiToPiiChanS2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 176314,
+    "artist_raw": "のんふいく!",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "すきぴのおかげ!",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/SasakiToPiiChanS2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 203275,
+    "artist_raw": "Ado",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "シンカ",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DemonsCrest-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 203275,
+    "artist_raw": "Soala",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ReaL",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DemonsCrest-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199007,
+    "artist_raw": "すりぃ",
+    "episodes": "1-4, 5-8, 9-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "ラキラキ",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZombieSagashitemasu-OP1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZombieSagashitemasu-OP1v2.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZombieSagashitemasu-OP1v3.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199007,
+    "artist_raw": "cadode",
+    "episodes": "1-4, 5-7, 8-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ソフトアポカリプス",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZombieSagashitemasu-ED1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZombieSagashitemasu-ED1v2.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ZombieSagashitemasu-ED1v3.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 178868,
+    "artist_raw": "十明",
+    "episodes": "2-10",
+    "role": "OP",
+    "sequence": 1,
+    "title": "乙女の剣",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 178868,
+    "artist_raw": "田村直美",
+    "episodes": "1",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ゆずれない願い",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 178868,
+    "artist_raw": "Yurina Kawaguchi",
+    "episodes": "2-9, 10",
+    "role": "ED",
+    "sequence": 2,
+    "title": "星灯",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-ED2.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-ED2v2.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213657,
+    "artist_raw": "ハンブレッダーズ",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "フォーエバーソング",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/YozakuraSanChiNoDaisakusenS2Part2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213657,
+    "artist_raw": "KID PHENOMENON",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "I'm still breathing",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/YozakuraSanChiNoDaisakusenS2Part2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 212799,
+    "artist_raw": "yama",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "さよならは言わない",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Marronnier-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 212799,
+    "artist_raw": null,
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "マロニエの花が咲く頃に",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Marronnier-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 187316,
+    "artist_raw": "amazarashi",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "悲しみさえ大人びて",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Suikoden-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 187316,
+    "artist_raw": "中村弘二",
+    "episodes": "12",
+    "role": "OP",
+    "sequence": 2,
+    "title": "まんがんぜんせきhao娘々 feat. ナナミ (CV.日原あゆみ)",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Suikoden-OP2.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 187316,
+    "artist_raw": "中村弘二",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "closed eye sun (feat. たかはしほのか)",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Suikoden-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 203473,
+    "artist_raw": "シカオ スガ",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "カゲボウシ",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KyoufuCollector-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 203473,
+    "artist_raw": "シカオ スガ",
+    "episodes": "2-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "迷路",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KyoufuCollector-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 209463,
+    "artist_raw": "原因は自分にある。",
+    "episodes": "2-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "逃光行",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KanataKara-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 209463,
+    "artist_raw": "名無し之太郎",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "光の側で",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KanataKara-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213658,
+    "artist_raw": "GLAY",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "NEVER SAY NEVER AGAIN",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DiamondNoAceActIIS2Part2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213658,
+    "artist_raw": "OxT",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ROAD TO BE BLUE",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DiamondNoAceActIIS2Part2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199594,
+    "artist_raw": "亜咲花",
+    "episodes": "1, 3-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "GO! GO! RAILWAY!!",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Tetsuryou-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199594,
+    "artist_raw": "てつりょー会",
+    "episodes": "2-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "わたし未来線",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Tetsuryou-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 188034,
+    "artist_raw": "ChouCho, 佐咲紗花",
+    "episodes": "1-12",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Nonstop Daydream",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-OP1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-OP1-Lyrics.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 188034,
+    "artist_raw": "渕上舞",
+    "episodes": "1-6, 8-12",
+    "role": "ED",
+    "sequence": 1,
+    "title": "おやすみなさいの続きです！",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-ED1.webm"
+     },
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-ED1-Lyrics.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 188034,
+    "artist_raw": "家元シスターズ",
+    "episodes": "7",
+    "role": "ED",
+    "sequence": 2,
+    "title": "いいえ！もっとLOVEでしょう？ ～Canʼt Stop Tank Love～",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-ED2.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199426,
+    "artist_raw": "GAN (岩田剛典)",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "螺旋",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/HotelInhumansS2-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199426,
+    "artist_raw": "ファントムシータ",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "スイートピー",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/HotelInhumansS2-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213068,
+    "artist_raw": "西川貴教",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "残響≠ブラスター",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Dandivine-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213068,
+    "artist_raw": "DayRe:",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ミカンセイオーディナリー",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/Dandivine-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 179876,
+    "artist_raw": "BUCK∞TICK",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "存在理由 改",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DarkMachine-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 179876,
+    "artist_raw": "三代目 J SOUL BROTHERS",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "Galaxy Mode",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/DarkMachine-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 187990,
+    "artist_raw": "JAM Project",
+    "episodes": "2-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Here we are！",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/BattleSpiritsReZekkaiNoKu-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 187990,
+    "artist_raw": "秘めごと",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "パルス",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/BattleSpiritsReZekkaiNoKu-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 216557,
+    "artist_raw": "あの",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "キライのちスキ！",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KeroroGunsou2026-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 216557,
+    "artist_raw": "PURPLE BUBBLE",
+    "episodes": "2-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "秘密のパノラマ",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/KeroroGunsou2026-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199068,
+    "artist_raw": "⻘酢",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "Walls And Bridges",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ShinTennisNoOujiSamaU17SelectionMatch-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 199068,
+    "artist_raw": "諏訪部順一, Hidenobu Kiuchi",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "⾦環蝕 phenomenal",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/ShinTennisNoOujiSamaU17SelectionMatch-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 194207,
+    "artist_raw": "朝井彩加, 諏訪部順一",
+    "episodes": "1-",
+    "role": "OP",
+    "sequence": 1,
+    "title": "パンどろぼうのうた",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/PanDorobou-OP1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 194207,
+    "artist_raw": "きゃりーぱみゅぱみゅ",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "Pang Pang Pang",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/PanDorobou-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 213298,
+    "artist_raw": "SHY",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "すばら進化！",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/YuruyuruZukan-ED1.webm"
+     }
+    ]
+   },
+   {
+    "anilist_id": 216860,
+    "artist_raw": "ななひら",
+    "episodes": "1-",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ぷにぷにぷにるんず ぷにックスバージョン",
+    "videos": [
+     {
+      "kind": "animethemes",
+      "url": "https://v.animethemes.moe/PunirunesS4-ED1.webm"
+     }
+    ]
+   }
+  ],
   "works": [
    {
     "anilist_id": 195604,
@@ -1092,10 +2239,10 @@
  "collector_version": "1.0.0",
  "dictionary": {
   "manifest": "dictionary/manifest.json",
-  "version": "2026-12-24"
+  "version": "2026-12-25"
  },
  "full_refresh": false,
- "generated_at": "2026-12-24T01:02:03Z",
+ "generated_at": "2026-12-25T00:58:47Z",
  "other_works": {
   "status": "ok",
   "themes": [
@@ -1174,9 +2321,15 @@
   ]
  },
  "schema_version": 1,
+ "theme_index": {
+  "manifest": "themes/manifest.json",
+  "themes": 14985,
+  "version": "2026-12-25",
+  "works": 5044
+ },
  "yt_trends": {
   "error": null,
-  "fetched_at": "2026-12-24T01:02:03Z",
+  "fetched_at": "2026-12-25T00:58:47Z",
   "items": [],
   "status": "disabled"
  }
