@@ -257,7 +257,7 @@
    {
     "anilist_id": 206949,
     "artist_raw": "魔法映像ひろめ隊",
-    "episodes": "2, 5, 8-9, 3, 6-7, 4, 10",
+    "episodes": "2, 5, 8-9, 12, 3, 6-7, 11, 4, 10",
     "role": "ED",
     "sequence": 1,
     "title": "ときめきアン・ドゥ・トロワ♪",
@@ -2239,10 +2239,10 @@
  "collector_version": "1.0.0",
  "dictionary": {
   "manifest": "dictionary/manifest.json",
-  "version": "2026-12-25"
+  "version": "2026-12-26"
  },
  "full_refresh": false,
- "generated_at": "2026-12-25T00:58:47Z",
+ "generated_at": "2026-12-26T00:46:06Z",
  "other_works": {
   "status": "ok",
   "themes": [
@@ -2324,12 +2324,12 @@
  "theme_index": {
   "manifest": "themes/manifest.json",
   "themes": 14985,
-  "version": "2026-12-25",
+  "version": "2026-12-26",
   "works": 5044
  },
  "yt_trends": {
   "error": null,
-  "fetched_at": "2026-12-25T00:58:47Z",
+  "fetched_at": "2026-12-26T00:46:06Z",
   "items": [],
   "status": "disabled"
  }
