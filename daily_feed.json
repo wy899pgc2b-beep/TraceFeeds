@@ -7,98 +7,6 @@
   "status": "ok",
   "themes": [
    {
-    "anilist_id": 195604,
-    "artist_raw": "ワニマ",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "消えない理由",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/BlackCloverS2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 195604,
-    "artist_raw": "ONE OR EIGHT",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "Yellow Brick Road",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/BlackCloverS2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 205909,
-    "artist_raw": "iri",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Period",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/HotaruNoYomeiri-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 205909,
-    "artist_raw": "TOOBOE",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "夢心地",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/HotaruNoYomeiri-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 191656,
-    "artist_raw": "三月のパンタシア",
-    "episodes": "1-3, 5-6, 7-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "風の中は走るっきゃないっ!",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NamaAnaru-OP1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NamaAnaru-OP1v2.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 191656,
-    "artist_raw": "ナナヲアカリ",
-    "episodes": "1-3, 4-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ぴ",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NamaAnaru-ED1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NamaAnaru-ED1v2.webm"
-     }
-    ]
-   },
-   {
     "anilist_id": 189123,
     "artist_raw": "aiko",
     "episodes": "1-7, 8, 9-",
@@ -131,98 +39,6 @@
      {
       "kind": "animethemes",
       "url": "https://v.animethemes.moe/AoNoHakoS2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213805,
-    "artist_raw": "THE BEAT GARDEN",
-    "episodes": "2-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "エスコート",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213805,
-    "artist_raw": "Superfly",
-    "episodes": "1-9, 10, 11",
-    "role": "ED",
-    "sequence": 1,
-    "title": "花蔭",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-ED1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-ED1v2.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KooriNoJouhekiS2-ED1v3.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 178083,
-    "artist_raw": "JO1",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "IGNITE",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/TokyoRevengersS4-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 178083,
-    "artist_raw": "go!go!vanillas",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "トリックスター",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/TokyoRevengersS4-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 172192,
-    "artist_raw": "FLOW",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Sorrow",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KikanshaNoMahouS2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 172192,
-    "artist_raw": "krage",
-    "episodes": "2-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "Everlasting",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KikanshaNoMahouS2-ED1.webm"
      }
     ]
    },
@@ -389,34 +205,6 @@
     ]
    },
    {
-    "anilist_id": 211778,
-    "artist_raw": "HoneyWorks",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "(影響力∞アイドル",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/SekaMajo-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 211778,
-    "artist_raw": "ロクデナシ",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "星を巡る",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/SekaMajo-ED1.webm"
-     }
-    ]
-   },
-   {
     "anilist_id": 204011,
     "artist_raw": "CLAN QUEEN",
     "episodes": "1-",
@@ -445,112 +233,6 @@
     ]
    },
    {
-    "anilist_id": 212503,
-    "artist_raw": "AYAME, Sizuk",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Diamond Dust",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/HyoukenS2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 212503,
-    "artist_raw": "内田真礼",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "COMPRESSION :["
-   },
-   {
-    "anilist_id": 195571,
-    "artist_raw": "MAN WITH A MISSION",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Firestarter",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ShuiroNoKamen-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 195571,
-    "artist_raw": "yutori",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "声",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ShuiroNoKamen-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 186742,
-    "artist_raw": "East Of Eden",
-    "episodes": "2-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Ghost Sequence",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ToaruAnbuNoItem-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 186742,
-    "artist_raw": "岸田教団＆THE明星ロケッツ",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "原子崩し",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ToaruAnbuNoItem-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 176314,
-    "artist_raw": "MADKID",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Unbroken",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/SasakiToPiiChanS2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 176314,
-    "artist_raw": "のんふいく!",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "すきぴのおかげ!",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/SasakiToPiiChanS2-ED1.webm"
-     }
-    ]
-   },
-   {
     "anilist_id": 203275,
     "artist_raw": "Ado",
     "episodes": "1-",
@@ -575,50 +257,6 @@
      {
       "kind": "animethemes",
       "url": "https://v.animethemes.moe/DemonsCrest-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 199007,
-    "artist_raw": "すりぃ",
-    "episodes": "1-4, 5-8, 9-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "ラキラキ",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZombieSagashitemasu-OP1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZombieSagashitemasu-OP1v2.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZombieSagashitemasu-OP1v3.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 199007,
-    "artist_raw": "cadode",
-    "episodes": "1-4, 5-7, 8-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ソフトアポカリプス",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZombieSagashitemasu-ED1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZombieSagashitemasu-ED1v2.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZombieSagashitemasu-ED1v3.webm"
      }
     ]
    },
@@ -767,34 +405,6 @@
     ]
    },
    {
-    "anilist_id": 203473,
-    "artist_raw": "シカオ スガ",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "カゲボウシ",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KyoufuCollector-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 203473,
-    "artist_raw": "シカオ スガ",
-    "episodes": "2-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "迷路",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KyoufuCollector-ED1.webm"
-     }
-    ]
-   },
-   {
     "anilist_id": 209463,
     "artist_raw": "原因は自分にある。",
     "episodes": "2-",
@@ -851,84 +461,6 @@
     ]
    },
    {
-    "anilist_id": 199594,
-    "artist_raw": "亜咲花",
-    "episodes": "1, 3-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "GO! GO! RAILWAY!!",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Tetsuryou-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 199594,
-    "artist_raw": "てつりょー会",
-    "episodes": "2-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "わたし未来線",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Tetsuryou-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 188034,
-    "artist_raw": "ChouCho, 佐咲紗花",
-    "episodes": "1-12",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Nonstop Daydream",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-OP1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-OP1-Lyrics.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 188034,
-    "artist_raw": "渕上舞",
-    "episodes": "1-6, 8-12",
-    "role": "ED",
-    "sequence": 1,
-    "title": "おやすみなさいの続きです！",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-ED1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-ED1-Lyrics.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 188034,
-    "artist_raw": "家元シスターズ",
-    "episodes": "7",
-    "role": "ED",
-    "sequence": 2,
-    "title": "いいえ！もっとLOVEでしょう？ ～Canʼt Stop Tank Love～",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/GirlsUndPanzerMottoLoveLoveSakusenDesu-ED2.webm"
-     }
-    ]
-   },
-   {
     "anilist_id": 199426,
     "artist_raw": "GAN (岩田剛典)",
     "episodes": "1-",
@@ -953,62 +485,6 @@
      {
       "kind": "animethemes",
       "url": "https://v.animethemes.moe/HotelInhumansS2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213068,
-    "artist_raw": "西川貴教",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "残響≠ブラスター",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Dandivine-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213068,
-    "artist_raw": "DayRe:",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ミカンセイオーディナリー",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Dandivine-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 179876,
-    "artist_raw": "BUCK∞TICK",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "存在理由 改",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DarkMachine-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 179876,
-    "artist_raw": "三代目 J SOUL BROTHERS",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "Galaxy Mode",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DarkMachine-ED1.webm"
      }
     ]
    },
@@ -1065,34 +541,6 @@
      {
       "kind": "animethemes",
       "url": "https://v.animethemes.moe/KeroroGunsou2026-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 199068,
-    "artist_raw": "⻘酢",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Walls And Bridges",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ShinTennisNoOujiSamaU17SelectionMatch-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 199068,
-    "artist_raw": "諏訪部順一, Hidenobu Kiuchi",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "⾦環蝕 phenomenal",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ShinTennisNoOujiSamaU17SelectionMatch-ED1.webm"
      }
     ]
    },
@@ -1155,50 +603,6 @@
   ],
   "works": [
    {
-    "anilist_id": 195604,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
-    "mal_id": 61967,
-    "media_type": "anime",
-    "prequel_ids": [
-     97940
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Studio Pierrot",
-    "title_en": "Black Clover Season 2",
-    "title_ja": "ブラッククローバー 第2期",
-    "title_romaji": "Black Clover 2nd Season"
-   },
-   {
-    "anilist_id": 205909,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
-    "mal_id": 63293,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "david production",
-    "title_en": "Firefly Wedding",
-    "title_ja": "ホタルの嫁入り",
-    "title_romaji": "Hotaru no Yomeiri"
-   },
-   {
-    "anilist_id": 191656,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
-    "mal_id": 61578,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Passione",
-    "title_en": "Even the Student Council Has Its Holes!",
-    "title_ja": "生徒会にも穴はある！",
-    "title_romaji": "Seitokai ni mo Ana wa Aru!"
-   },
-   {
     "anilist_id": 189123,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
     "mal_id": 61323,
@@ -1213,54 +617,6 @@
     "title_en": "Blue Box Season 2",
     "title_ja": "アオのハコ Season２",
     "title_romaji": "Ao no Hako Season 2"
-   },
-   {
-    "anilist_id": 213805,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
-    "mal_id": 64534,
-    "media_type": "anime",
-    "prequel_ids": [
-     186497
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Studio KAI",
-    "title_en": "The Ramparts of Ice Season 2",
-    "title_ja": "氷の城壁 第2期",
-    "title_romaji": "Koori no Jouheki 2nd Season"
-   },
-   {
-    "anilist_id": 178083,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
-    "mal_id": 59088,
-    "media_type": "anime",
-    "prequel_ids": [
-     163329
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "LIDENFILMS",
-    "title_en": "Tokyo Revengers: War of the Three Titans Arc",
-    "title_ja": "東京リベンジャーズ 三天戦争編",
-    "title_romaji": "Tokyo Revengers: Santen Sensou-hen"
-   },
-   {
-    "anilist_id": 172192,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-    "mal_id": 57612,
-    "media_type": "anime",
-    "prequel_ids": [
-     163142
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Arvo Animation",
-    "title_en": "A Returner's Magic Should be Special Season 2",
-    "title_ja": "帰還者の魔法は特別です 第2期",
-    "title_romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
    },
    {
     "anilist_id": 206949,
@@ -1339,20 +695,6 @@
     "title_romaji": "Tantei wa Mou, Shindeiru. Season 2"
    },
    {
-    "anilist_id": 211778,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-    "mal_id": 64084,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Bridge",
-    "title_en": "The World's Strongest Witch",
-    "title_ja": "世界最強の魔女、始めました",
-    "title_romaji": "Sekai Saikyou no Majo, Hajimemashita"
-   },
-   {
     "anilist_id": 204011,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
     "mal_id": 63098,
@@ -1367,66 +709,6 @@
     "title_romaji": "PSYЯEN"
    },
    {
-    "anilist_id": 212503,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
-    "mal_id": 64254,
-    "media_type": "anime",
-    "prequel_ids": [
-     148116
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Zero-G",
-    "title_en": "The Iceblade Sorcerer Shall Rule the World II",
-    "title_ja": "冰剣の魔術師が世界を統べるⅡ",
-    "title_romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II"
-   },
-   {
-    "anilist_id": 195571,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-    "mal_id": 61999,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "100studio",
-    "title_en": "The Vermilion Mask",
-    "title_ja": "朱色の仮面",
-    "title_romaji": "Shuiro no Kamen"
-   },
-   {
-    "anilist_id": 186742,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
-    "mal_id": 61014,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "J.C.STAFF",
-    "title_en": "A Certain Dark Item",
-    "title_ja": "とある暗部の少女共棲",
-    "title_romaji": "Toaru Anbu no ITEM"
-   },
-   {
-    "anilist_id": 176314,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
-    "mal_id": 58518,
-    "media_type": "anime",
-    "prequel_ids": [
-     152682
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "SILVER LINK.",
-    "title_en": "Sasaki and Peeps Season 2",
-    "title_ja": "佐々木とピーちゃん シーズン２",
-    "title_romaji": "Sasaki to Pii-chan Season 2"
-   },
-   {
     "anilist_id": 203275,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
     "mal_id": 63045,
@@ -1439,20 +721,6 @@
     "title_en": "Devils' Crest",
     "title_ja": "デモンズ・クレスト",
     "title_romaji": "Demons' Crest"
-   },
-   {
-    "anilist_id": 199007,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
-    "mal_id": 62524,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Studio Comet",
-    "title_en": "#I'm Looking For a Zombie",
-    "title_ja": "#ゾンビさがしてます",
-    "title_romaji": "#Zombie Sagashitemasu"
    },
    {
     "anilist_id": 178868,
@@ -1543,20 +811,6 @@
     "title_romaji": "Gensou Suikoden"
    },
    {
-    "anilist_id": 203473,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
-    "mal_id": 63053,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Studio Palette",
-    "title_en": "HORROR COLLECTOR",
-    "title_ja": "恐怖コレクター",
-    "title_romaji": "Kyoufu Collector"
-   },
-   {
     "anilist_id": 209463,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
     "mal_id": 63753,
@@ -1587,34 +841,6 @@
     "title_romaji": "Diamond no Ace act II: Second Season Part 2"
    },
    {
-    "anilist_id": 199594,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
-    "mal_id": 62615,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "East Fish Studio",
-    "title_en": "TETSURYO! Meet With Tetsudou Musume",
-    "title_ja": "てつりょー！meet with 鉄道むすめ",
-    "title_romaji": "Tetsuryou! meet with Tetsudou Musume"
-   },
-   {
-    "anilist_id": 188034,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
-    "mal_id": 61227,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "P.A.WORKS",
-    "title_en": null,
-    "title_ja": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
-    "title_romaji": "Girls und Panzer: Motto Love Love Sakusen desu!"
-   },
-   {
     "anilist_id": 199426,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "mal_id": 62590,
@@ -1629,34 +855,6 @@
     "title_en": "HOTEL INHUMANS Season 2",
     "title_ja": "ホテル・インヒューマンズ 第2期",
     "title_romaji": "Hotel Inhumans 2nd Season"
-   },
-   {
-    "anilist_id": 213068,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
-    "mal_id": 64344,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "LIDENFILMS",
-    "title_en": "Dandivine",
-    "title_ja": "獣王武神ダンデヴァイン",
-    "title_romaji": "Juuou Mujin Dandivine"
-   },
-   {
-    "anilist_id": 179876,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
-    "mal_id": 59415,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Production +h",
-    "title_en": "DARK MACHINE THE ANIMATION",
-    "title_ja": "DARK MACHINE -The Animation-",
-    "title_romaji": "DARK MACHINE: The Animation"
    },
    {
     "anilist_id": 215835,
@@ -1703,22 +901,6 @@
     "title_romaji": "Keroro Gunsou☆"
    },
    {
-    "anilist_id": 199068,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png",
-    "mal_id": 62534,
-    "media_type": "anime",
-    "prequel_ids": [
-     165810
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "M.S.C",
-    "title_en": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-    "title_ja": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
-    "title_romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen"
-   },
-   {
     "anilist_id": 194207,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194207-7n4M6jOwLdcF.jpg",
     "mal_id": 62039,
@@ -1761,20 +943,6 @@
     "title_romaji": "Majime na Kimi ni Hamaru Karada THE ANIMATION"
    },
    {
-    "anilist_id": 216926,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216926-FDFaH12RueCw.png",
-    "mal_id": 65038,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "T-REX",
-    "title_en": null,
-    "title_ja": "お隣の贄",
-    "title_romaji": "Otonari no Nie"
-   },
-   {
     "anilist_id": 218938,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218938-i29Q90gbQcZQ.png",
     "mal_id": 65184,
@@ -1789,6 +957,20 @@
     "title_romaji": "Hotaru no Yomeiri: Choitashi"
    },
    {
+    "anilist_id": 216926,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216926-FDFaH12RueCw.png",
+    "mal_id": 65038,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "sequel_ids": [],
+    "studio": "T-REX",
+    "title_en": null,
+    "title_ja": "お隣の贄",
+    "title_romaji": "Otonari no Nie"
+   },
+   {
     "anilist_id": 217009,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217009-jcuGzZxbNDQo.png",
     "mal_id": 65035,
@@ -1801,6 +983,34 @@
     "title_en": null,
     "title_ja": "ギャルズフィクション THE ANIMATION",
     "title_romaji": "Gals Fiction THE ANIMATION"
+   },
+   {
+    "anilist_id": 214974,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214974-fM9q0ki7fCVl.jpg",
+    "mal_id": 62218,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "sequel_ids": [],
+    "studio": "Soyep",
+    "title_en": "The Guardian of Daxia",
+    "title_ja": "大夏守墓人",
+    "title_romaji": "Da Xia Shou Mu Ren"
+   },
+   {
+    "anilist_id": 215989,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215989-jXzvgQ6QVAhj.png",
+    "mal_id": 64884,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "sequel_ids": [],
+    "studio": "Suzuki Mirano petit",
+    "title_en": null,
+    "title_ja": "堕ちるパート妻 年下男との情事に溺れた果てに…",
+    "title_romaji": "Ochiru Part Tsuma - Toshishita Otoko to no Jouji ni Oboreta Hate ni..."
    },
    {
     "anilist_id": 209709,
@@ -1833,18 +1043,18 @@
     "title_romaji": "Duel Masters LOST: Danzai no Shounen"
    },
    {
-    "anilist_id": 215989,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215989-jXzvgQ6QVAhj.png",
-    "mal_id": 64884,
+    "anilist_id": 214443,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214443-0xrurj3XnjFD.png",
+    "mal_id": null,
     "media_type": "anime",
     "prequel_ids": [],
     "season": "FALL",
     "season_year": 2026,
     "sequel_ids": [],
-    "studio": "Suzuki Mirano petit",
+    "studio": "Nur",
     "title_en": null,
-    "title_ja": "堕ちるパート妻 年下男との情事に溺れた果てに…",
-    "title_romaji": "Ochiru Part Tsuma - Toshishita Otoko to no Jouji ni Oboreta Hate ni..."
+    "title_ja": "ヒトリ妻",
+    "title_romaji": "Hitori Tsuma"
    },
    {
     "anilist_id": 206215,
@@ -1861,34 +1071,6 @@
     "title_en": null,
     "title_ja": "武动乾坤 第7季",
     "title_romaji": "Wu Dong Qiankun 7"
-   },
-   {
-    "anilist_id": 214974,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214974-fM9q0ki7fCVl.jpg",
-    "mal_id": 62218,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Soyep",
-    "title_en": "The Guardian of Daxia",
-    "title_ja": "大夏守墓人",
-    "title_romaji": "Da Xia Shou Mu Ren"
-   },
-   {
-    "anilist_id": 214443,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214443-0xrurj3XnjFD.png",
-    "mal_id": null,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Nur",
-    "title_en": null,
-    "title_ja": "ヒトリ妻",
-    "title_romaji": "Hitori Tsuma"
    },
    {
     "anilist_id": 215527,
@@ -1933,6 +1115,20 @@
     "title_romaji": "Lingjing Xingzhe"
    },
    {
+    "anilist_id": 217459,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217459-Ndh8043V6SLZ.png",
+    "mal_id": 65117,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "sequel_ids": [],
+    "studio": "Nur",
+    "title_en": null,
+    "title_ja": "姉モネ",
+    "title_romaji": "Anemone"
+   },
+   {
     "anilist_id": 217941,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217941-mKLQabW8POTj.png",
     "mal_id": 65234,
@@ -1949,20 +1145,6 @@
     "title_romaji": "Hitozuma to Netorare Ryokou Jou: Hajimete no Netorare"
    },
    {
-    "anilist_id": 217459,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217459-Ndh8043V6SLZ.png",
-    "mal_id": 65117,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Nur",
-    "title_en": null,
-    "title_ja": "姉モネ",
-    "title_romaji": "Anemone"
-   },
-   {
     "anilist_id": 217458,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217458-4UzRLv5prn2x.png",
     "mal_id": 65116,
@@ -1977,36 +1159,6 @@
     "title_romaji": "Akuryou Taisan! Onegai! Shikigami-sama"
    },
    {
-    "anilist_id": 218931,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218931-m9AdKoWInuM5.png",
-    "mal_id": null,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "T-REX",
-    "title_en": null,
-    "title_ja": "さくら裂ク 散ル花びら",
-    "title_romaji": "Sakura Saku Chiru Hanabira"
-   },
-   {
-    "anilist_id": 205289,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205289-RYXB6QzgHUMZ.png",
-    "mal_id": 63221,
-    "media_type": "anime",
-    "prequel_ids": [
-     128020
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "TECARAT",
-    "title_en": null,
-    "title_ja": "ノーマン・ザ・スノーマン ~こどもたちのひとつ星~",
-    "title_romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi"
-   },
-   {
     "anilist_id": 213298,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213298-ymB1Sw0yDZ0Y.jpg",
     "mal_id": 64430,
@@ -2019,6 +1171,22 @@
     "title_en": null,
     "title_ja": "ゆるゆる図鑑",
     "title_romaji": "Yuruyuru Zukan"
+   },
+   {
+    "anilist_id": 220171,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220171-4uKHYiPstQ0t.jpg",
+    "mal_id": 59953,
+    "media_type": "anime",
+    "prequel_ids": [
+     211181
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "sequel_ids": [],
+    "studio": "Sparkly Key Animation",
+    "title_en": null,
+    "title_ja": "牧神记5",
+    "title_romaji": "Mu Shen Ji 5"
    },
    {
     "anilist_id": 207217,
@@ -2049,22 +1217,6 @@
     "title_en": "YU-SANCHi! from YU-HACHi",
     "title_ja": "ゆうさんち！from 遊ハち",
     "title_romaji": "Yuusanchi! from Yuuhachi"
-   },
-   {
-    "anilist_id": 220171,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220171-4uKHYiPstQ0t.jpg",
-    "mal_id": 59953,
-    "media_type": "anime",
-    "prequel_ids": [
-     211181
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Sparkly Key Animation",
-    "title_en": null,
-    "title_ja": "牧神记5",
-    "title_romaji": "Mu Shen Ji 5"
    },
    {
     "anilist_id": 217624,
@@ -2161,7 +1313,7 @@
    {
     "anilist_id": 217787,
     "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
-    "mal_id": 64211,
+    "mal_id": 65466,
     "media_type": "anime",
     "prequel_ids": [],
     "season": "FALL",
@@ -2187,20 +1339,20 @@
     "title_romaji": "Mazenchu"
    },
    {
-    "anilist_id": 217282,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217282-fRAAhF2b5eIr.png",
-    "mal_id": 65409,
+    "anilist_id": 218679,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218679-6nkG8AEtf0UZ.png",
+    "mal_id": null,
     "media_type": "anime",
     "prequel_ids": [
-     204698
+     199603
     ],
     "season": "FALL",
     "season_year": 2026,
     "sequel_ids": [],
-    "studio": null,
+    "studio": "SAMG Animation",
     "title_en": null,
-    "title_ja": "ゲルぴよ 2",
-    "title_romaji": "GelPiyo 2"
+    "title_ja": "쥬얼스타 캐치! 티니핑",
+    "title_romaji": "Jewel Star Catch! Tiniping"
    },
    {
     "anilist_id": 219507,
@@ -2217,32 +1369,16 @@
     "title_en": null,
     "title_ja": "お茶犬 ーちょびっとものがたりー",
     "title_romaji": "Ocha-ken: Chobitto Monogatari"
-   },
-   {
-    "anilist_id": 218679,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218679-6nkG8AEtf0UZ.png",
-    "mal_id": null,
-    "media_type": "anime",
-    "prequel_ids": [
-     199603
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "SAMG Animation",
-    "title_en": null,
-    "title_ja": "쥬얼스타 캐치! 티니핑",
-    "title_romaji": "Jewel Star Catch! Tiniping"
    }
   ]
  },
  "collector_version": "1.0.0",
  "dictionary": {
   "manifest": "dictionary/manifest.json",
-  "version": "2026-12-26"
+  "version": "2026-12-27"
  },
- "full_refresh": false,
- "generated_at": "2026-12-26T00:46:06Z",
+ "full_refresh": true,
+ "generated_at": "2026-12-27T00:15:46Z",
  "other_works": {
   "status": "ok",
   "themes": [
@@ -2287,9 +1423,23 @@
     "role": "theme",
     "title": "君の傘",
     "wikidata_id": "Q136745236"
+   },
+   {
+    "artist_raw": "唐沢美帆",
+    "recording_wikidata_id": "Q141485395",
+    "role": "theme",
+    "title": "ToCoda",
+    "wikidata_id": "Q140442063"
    }
   ],
   "works": [
+   {
+    "media_type": "movie",
+    "title_en": "Sound! Euphonium: The Final Movie, Part 1",
+    "title_ja": "最終楽章 響け！ユーフォニアム 前編",
+    "wikidata_id": "Q140442063",
+    "year": 2026
+   },
    {
     "media_type": "movie",
     "title_en": "Chainsaw Man – The Movie: Reze Arc",
@@ -2324,12 +1474,12 @@
  "theme_index": {
   "manifest": "themes/manifest.json",
   "themes": 14985,
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "works": 5044
  },
  "yt_trends": {
   "error": null,
-  "fetched_at": "2026-12-26T00:46:06Z",
+  "fetched_at": "2026-12-27T00:15:46Z",
   "items": [],
   "status": "disabled"
  }
