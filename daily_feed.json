@@ -1375,10 +1375,10 @@
  "collector_version": "1.0.0",
  "dictionary": {
   "manifest": "dictionary/manifest.json",
-  "version": "2026-12-30"
+  "version": "2026-12-31"
  },
  "full_refresh": false,
- "generated_at": "2026-12-30T01:44:12Z",
+ "generated_at": "2026-12-31T01:26:40Z",
  "other_works": {
   "status": "ok",
   "themes": [
@@ -1473,13 +1473,13 @@
  "schema_version": 1,
  "theme_index": {
   "manifest": "themes/manifest.json",
-  "themes": 14985,
-  "version": "2026-12-30",
-  "works": 5044
+  "themes": 15646,
+  "version": "2026-12-31",
+  "works": 5177
  },
  "yt_trends": {
   "error": null,
-  "fetched_at": "2026-12-30T01:44:12Z",
+  "fetched_at": "2026-12-31T01:26:40Z",
   "items": [],
   "status": "disabled"
  }
