@@ -1,1384 +1,1694 @@
 {
  "anime": {
   "season": {
-   "season": "FALL",
-   "year": 2026
+   "season": "WINTER",
+   "year": 2027
   },
   "status": "ok",
-  "themes": [
-   {
-    "anilist_id": 189123,
-    "artist_raw": "aiko",
-    "episodes": "1-7, 8, 9-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "あなたの花の色",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/AoNoHakoS2-OP1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/AoNoHakoS2-OP1v2.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/AoNoHakoS2-OP1v3.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 189123,
-    "artist_raw": "エルスウェア紀行",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "blue in",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/AoNoHakoS2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 206949,
-    "artist_raw": "角巻わため",
-    "episodes": "1-2, 4-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "リスポーン!!",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NiaListon-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 206949,
-    "artist_raw": "井上ほの花, 内田真礼",
-    "episodes": "3",
-    "role": "OP",
-    "sequence": 2,
-    "title": "Deux Livres",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NiaListon-OP2.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 206949,
-    "artist_raw": "魔法映像ひろめ隊",
-    "episodes": "2, 5, 8-9, 12, 3, 6-7, 11, 4, 10",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ときめきアン・ドゥ・トロワ♪",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NiaListon-ED1.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NiaListon-ED1v2.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/NiaListon-ED1v3.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 186541,
-    "artist_raw": "FLOW",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "UNSTOPPABLE",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Saikyosoubi-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 186541,
-    "artist_raw": "ASTERISM",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "MY WAY",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Saikyosoubi-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 206814,
-    "artist_raw": "メガテラ・ゼロ",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "オノガミ",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DragonBallSuperBeerus-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 206814,
-    "artist_raw": "ビッケブランカ",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "完璧のペキ",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DragonBallSuperBeerus-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 205896,
-    "artist_raw": "310",
-    "episodes": "2-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "未来の足跡",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZeroBelievers-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 205896,
-    "artist_raw": "Suupeas",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "Fall in Dream",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/ZeroBelievers-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 152677,
-    "artist_raw": "心梅",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "この心臓に花束を",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/TanteiWaMouShindeiruS2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 152677,
-    "artist_raw": "カグラナナ",
-    "episodes": "2-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "白昼夢",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/TanteiWaMouShindeiruS2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 204011,
-    "artist_raw": "CLAN QUEEN",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "WARNING!!",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Psyren-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 204011,
-    "artist_raw": "Who-ya Extended",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ICARUS",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Psyren-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 203275,
-    "artist_raw": "Ado",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "シンカ",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DemonsCrest-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 203275,
-    "artist_raw": "Soala",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ReaL",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DemonsCrest-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 178868,
-    "artist_raw": "十明",
-    "episodes": "2-10",
-    "role": "OP",
-    "sequence": 1,
-    "title": "乙女の剣",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 178868,
-    "artist_raw": "田村直美",
-    "episodes": "1",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ゆずれない願い",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 178868,
-    "artist_raw": "Yurina Kawaguchi",
-    "episodes": "2-9, 10",
-    "role": "ED",
-    "sequence": 2,
-    "title": "星灯",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-ED2.webm"
-     },
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/MagicKnightRayearth2026-ED2v2.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213657,
-    "artist_raw": "ハンブレッダーズ",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "フォーエバーソング",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/YozakuraSanChiNoDaisakusenS2Part2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213657,
-    "artist_raw": "KID PHENOMENON",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "I'm still breathing",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/YozakuraSanChiNoDaisakusenS2Part2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 212799,
-    "artist_raw": "yama",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "さよならは言わない",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Marronnier-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 212799,
-    "artist_raw": null,
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "マロニエの花が咲く頃に",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Marronnier-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 187316,
-    "artist_raw": "amazarashi",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "悲しみさえ大人びて",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Suikoden-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 187316,
-    "artist_raw": "中村弘二",
-    "episodes": "12",
-    "role": "OP",
-    "sequence": 2,
-    "title": "まんがんぜんせきhao娘々 feat. ナナミ (CV.日原あゆみ)",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Suikoden-OP2.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 187316,
-    "artist_raw": "中村弘二",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "closed eye sun (feat. たかはしほのか)",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/Suikoden-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 209463,
-    "artist_raw": "原因は自分にある。",
-    "episodes": "2-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "逃光行",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KanataKara-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 209463,
-    "artist_raw": "名無し之太郎",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "光の側で",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KanataKara-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213658,
-    "artist_raw": "GLAY",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "NEVER SAY NEVER AGAIN",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DiamondNoAceActIIS2Part2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213658,
-    "artist_raw": "OxT",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ROAD TO BE BLUE",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/DiamondNoAceActIIS2Part2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 199426,
-    "artist_raw": "GAN (岩田剛典)",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "螺旋",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/HotelInhumansS2-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 199426,
-    "artist_raw": "ファントムシータ",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "スイートピー",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/HotelInhumansS2-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 187990,
-    "artist_raw": "JAM Project",
-    "episodes": "2-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "Here we are！",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/BattleSpiritsReZekkaiNoKu-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 187990,
-    "artist_raw": "秘めごと",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "パルス",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/BattleSpiritsReZekkaiNoKu-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 216557,
-    "artist_raw": "あの",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "キライのちスキ！",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KeroroGunsou2026-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 216557,
-    "artist_raw": "PURPLE BUBBLE",
-    "episodes": "2-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "秘密のパノラマ",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/KeroroGunsou2026-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 194207,
-    "artist_raw": "朝井彩加, 諏訪部順一",
-    "episodes": "1-",
-    "role": "OP",
-    "sequence": 1,
-    "title": "パンどろぼうのうた",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/PanDorobou-OP1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 194207,
-    "artist_raw": "きゃりーぱみゅぱみゅ",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "Pang Pang Pang",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/PanDorobou-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 213298,
-    "artist_raw": "SHY",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "すばら進化！",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/YuruyuruZukan-ED1.webm"
-     }
-    ]
-   },
-   {
-    "anilist_id": 216860,
-    "artist_raw": "ななひら",
-    "episodes": "1-",
-    "role": "ED",
-    "sequence": 1,
-    "title": "ぷにぷにぷにるんず ぷにックスバージョン",
-    "videos": [
-     {
-      "kind": "animethemes",
-      "url": "https://v.animethemes.moe/PunirunesS4-ED1.webm"
-     }
-    ]
-   }
-  ],
+  "themes": [],
   "works": [
    {
-    "anilist_id": 189123,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-    "mal_id": 61323,
+    "anilist_id": 177704,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
+    "mal_id": 58934,
     "media_type": "anime",
     "prequel_ids": [
-     170942
+     166610
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Electric Circus",
-    "title_en": "Blue Box Season 2",
-    "title_ja": "アオのハコ Season２",
-    "title_romaji": "Ao no Hako Season 2"
+    "studio": "A-1 Pictures",
+    "title_en": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+    "title_ja": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+    "title_romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen"
    },
    {
-    "anilist_id": 206949,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
-    "mal_id": 63382,
+    "anilist_id": 186822,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png",
+    "mal_id": 61035,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "KONAMI animation",
-    "title_en": "Nia Liston: The Merciless Maiden",
-    "title_ja": "凶乱令嬢ニア・リストン",
-    "title_romaji": "Kyouran Reijou Nia Liston"
+    "studio": "CloverWorks",
+    "title_en": "The Guy She Was Interested In Wasn't a Guy At All",
+    "title_ja": "気になってる人が男じゃなかった",
+    "title_romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta"
    },
    {
-    "anilist_id": 186541,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-    "mal_id": 60948,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "studio A-CAT",
-    "title_en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-    "title_ja": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-    "title_romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai"
-   },
-   {
-    "anilist_id": 206814,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
-    "mal_id": 63367,
+    "anilist_id": 189323,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
+    "mal_id": 61338,
     "media_type": "anime",
     "prequel_ids": [
-     813,
-     20635,
-     170083
+     176508
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Toei Animation",
-    "title_en": "Dragon Ball Super: Beerus",
-    "title_ja": "ドラゴンボール超 ビルス",
-    "title_romaji": "Dragon Ball Super: Beerus"
+    "studio": "C2C",
+    "title_en": "Shangri-La Frontier Season 3",
+    "title_ja": "シャングリラ・フロンティア 3rd season",
+    "title_romaji": "Shangri-La Frontier 3rd Season"
    },
    {
-    "anilist_id": 205896,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-    "mal_id": 63292,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "HORNETS",
-    "title_en": "Full Clearing Another World under a Goddess with Zero Believers",
-    "title_ja": "信者ゼロの女神サマと始める異世界攻略",
-    "title_romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
-   },
-   {
-    "anilist_id": 152677,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-    "mal_id": 52480,
+    "anilist_id": 204363,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204363-MtBgHE8uhEpJ.jpg",
+    "mal_id": 63139,
     "media_type": "anime",
     "prequel_ids": [
-     128712
+     184237
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "ENGI",
-    "title_en": "The Detective Is Already Dead Season 2",
-    "title_ja": "探偵はもう、死んでいる。Season2",
-    "title_romaji": "Tantei wa Mou, Shindeiru. Season 2"
+    "studio": "TMS Entertainment",
+    "title_en": "SAKAMOTO DAYS Season 2",
+    "title_ja": "SAKAMOTO DAYS 第2期",
+    "title_romaji": "SAKAMOTO DAYS 2nd Season"
    },
    {
-    "anilist_id": 204011,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-    "mal_id": 63098,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Satelight",
-    "title_en": "PSYREN",
-    "title_ja": "PSYREN -サイレン-",
-    "title_romaji": "PSYЯEN"
-   },
-   {
-    "anilist_id": 203275,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-    "mal_id": 63045,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Production I.G",
-    "title_en": "Devils' Crest",
-    "title_ja": "デモンズ・クレスト",
-    "title_romaji": "Demons' Crest"
-   },
-   {
-    "anilist_id": 178868,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
-    "mal_id": 59204,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "E&H Production",
-    "title_en": "Magic Knight Rayearth (2026)",
-    "title_ja": "魔法騎士レイアース (2026)",
-    "title_romaji": "Magic Knight Rayearth (2026)"
-   },
-   {
-    "anilist_id": 213657,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
-    "mal_id": 64503,
+    "anilist_id": 169579,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png",
+    "mal_id": 56732,
     "media_type": "anime",
     "prequel_ids": [
-     182578
+     129898
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "SILVER LINK.",
-    "title_en": "Mission: Yozakura Family Season 2 Part 2",
-    "title_ja": "夜桜さんちの大作戦 第2期 第2クール",
-    "title_romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+    "title_en": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+    "title_ja": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
+    "title_romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season"
    },
    {
-    "anilist_id": 195448,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-tdRfXlBhpWF0.jpg",
-    "mal_id": 61968,
+    "anilist_id": 171630,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg",
+    "mal_id": 57557,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "WIT STUDIO",
+    "title_en": "THE ONE PIECE",
+    "title_ja": "THE ONE PIECE",
+    "title_romaji": "THE ONE PIECE"
+   },
+   {
+    "anilist_id": 197620,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
+    "mal_id": 65066,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Qzil.la",
+    "title_en": "Sekiro: No Defeat",
+    "title_ja": "SEKIRO: NO DEFEAT",
+    "title_romaji": "SEKIRO: NO DEFEAT"
+   },
+   {
+    "anilist_id": 204747,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
+    "mal_id": 63193,
     "media_type": "anime",
     "prequel_ids": [
-     173533
+     153800
     ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Shaft",
-    "title_en": null,
-    "title_ja": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
-    "title_romaji": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre"
-   },
-   {
-    "anilist_id": 218039,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
-    "mal_id": 65170,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "HEVN STAGE",
-    "title_en": null,
-    "title_ja": "デヴァンプス",
-    "title_romaji": "DemVAMPS"
-   },
-   {
-    "anilist_id": 212799,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-    "mal_id": 64326,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "J.C.STAFF",
-    "title_en": "The Seven Knights of the Marronnier Kingdom",
-    "title_ja": "マロニエ王国の七人の騎士",
-    "title_romaji": "Marronnier Oukoku no Shichinin no Kishi"
+    "title_en": "One Punch Man Season 3 Part 2",
+    "title_ja": "ワンパンマン 第3期第2クール",
+    "title_romaji": "One Punch Man 3 Part 2"
    },
    {
-    "anilist_id": 187316,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
-    "mal_id": 61140,
+    "anilist_id": 181951,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
+    "mal_id": 59928,
     "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "prequel_ids": [
+     145728
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "KONAMI animation",
-    "title_en": "Suikoden",
-    "title_ja": "幻想水滸伝",
-    "title_romaji": "Gensou Suikoden"
+    "studio": "Passione",
+    "title_en": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
+    "title_ja": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
+    "title_romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season"
    },
    {
-    "anilist_id": 209463,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
-    "mal_id": 63753,
+    "anilist_id": 202564,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202564-gueNtbyEJWfm.jpg",
+    "mal_id": 62989,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "ROLL2",
+    "title_en": "Now That We Draw",
+    "title_ja": "描くなるうえは",
+    "title_romaji": "Kakunaru Ue wa"
+   },
+   {
+    "anilist_id": 213752,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-YfDpYySkg9ZM.jpg",
+    "mal_id": 64524,
+    "media_type": "anime",
+    "prequel_ids": [
+     199547
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "bones film",
+    "title_en": "MARRIAGETOXIN Season 2",
+    "title_ja": "マリッジトキシン 第2期",
+    "title_romaji": "MARRIAGETOXIN 2nd Season"
+   },
+   {
+    "anilist_id": 204579,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204579-2MZs9F70Fp2M.png",
+    "mal_id": 63174,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "SynergySP",
+    "title_en": "Are You a Jirai Girl, Chihara-san?",
+    "title_ja": "地雷なんですか？地原さん",
+    "title_romaji": "Jirai nan desu ka? Chihara-san"
+   },
+   {
+    "anilist_id": 209980,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
+    "mal_id": 63822,
+    "media_type": "anime",
+    "prequel_ids": [
+     170110
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Millepensee",
+    "title_en": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
+    "title_ja": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
+    "title_romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season"
+   },
+   {
+    "anilist_id": 216624,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
+    "mal_id": 64950,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "STUDIO fu",
+    "title_en": "SSS-Class Revival Hunter",
+    "title_ja": "死して生きるSSS級ハンター",
+    "title_romaji": "Shishite Ikiru SSS-kyuu Hunter"
+   },
+   {
+    "anilist_id": 217070,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
+    "mal_id": 65032,
+    "media_type": "anime",
+    "prequel_ids": [
+     188139
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Doga Kobo",
+    "title_en": "Though I Am an Inept Villainess Cour 2",
+    "title_ja": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+    "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2"
+   },
+   {
+    "anilist_id": 196333,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
+    "mal_id": 62100,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Production +h",
+    "title_en": "Hirayasumi",
+    "title_ja": "ひらやすみ",
+    "title_romaji": "Hirayasumi"
+   },
+   {
+    "anilist_id": 186741,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
+    "mal_id": 61015,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "BLADE",
+    "title_en": "The Kept Man of the Princess Knight",
+    "title_ja": "姫騎士様のヒモ",
+    "title_romaji": "Himekishi-sama no Himo"
+   },
+   {
+    "anilist_id": 219548,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+    "mal_id": 65323,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "EOTA",
+    "title_en": "Spirit Circle",
+    "title_ja": "スピリットサークル",
+    "title_romaji": "Spirit Circle"
+   },
+   {
+    "anilist_id": 188892,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
+    "mal_id": 61304,
+    "media_type": "anime",
+    "prequel_ids": [
+     177552
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "SynergySP",
+    "title_en": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+    "title_ja": "黒岩メダカに私の可愛いが通じない 第2期",
+    "title_romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season"
+   },
+   {
+    "anilist_id": 206874,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-I8qWXitOSEP0.png",
+    "mal_id": 63632,
+    "media_type": "anime",
+    "prequel_ids": [
+     137667
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "B.CMAY PICTURES",
+    "title_en": "Lord of Mysteries Season 2",
+    "title_ja": "诡秘之主 无面人篇​",
+    "title_romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian"
+   },
+   {
+    "anilist_id": 208766,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+    "mal_id": 63640,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "A-1 Pictures",
+    "title_en": null,
+    "title_ja": "ブレス",
+    "title_romaji": "Bless"
+   },
+   {
+    "anilist_id": 202503,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+    "mal_id": 62978,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Studio Palette",
+    "title_en": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+    "title_ja": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+    "title_romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+   },
+   {
+    "anilist_id": 190244,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
+    "mal_id": 63934,
+    "media_type": "anime",
+    "prequel_ids": [
+     151380
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Fugaku",
+    "title_en": null,
+    "title_ja": "デート・ア・ライブF Last Date",
+    "title_romaji": "Date A Live F Last Date"
+   },
+   {
+    "anilist_id": 194213,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194213-MZDr0UcflB0Y.jpg",
+    "mal_id": 61813,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "MADHOUSE",
+    "title_en": "ghost – end of night",
+    "title_ja": "ghost／夜の果て",
+    "title_romaji": "ghost／yoru no hate"
+   },
+   {
+    "anilist_id": 183960,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-XTQoLFgmd8KL.png",
+    "mal_id": 60253,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Durandal",
+    "title_en": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+    "title_ja": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
+    "title_romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku"
+   },
+   {
+    "anilist_id": 197619,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+    "mal_id": 62311,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "TROYCA",
+    "title_en": "Bride of the Barrier Master",
+    "title_ja": "結界師の一輪華",
+    "title_romaji": "Kekkaishi no Ichirinka"
+   },
+   {
+    "anilist_id": 205130,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205130-oasZ91IQMhMN.jpg",
+    "mal_id": 63215,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "LIDENFILMS",
+    "title_en": null,
+    "title_ja": "ヒストリエ",
+    "title_romaji": "Historié"
+   },
+   {
+    "anilist_id": 213360,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
+    "mal_id": 64439,
+    "media_type": "anime",
+    "prequel_ids": [
+     196935
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "ZEXCS",
+    "title_en": "Akane-banashi Season 2",
+    "title_ja": "あかね噺 第2期",
+    "title_romaji": "Akane-banashi 2nd Season"
+   },
+   {
+    "anilist_id": 200578,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
+    "mal_id": 62808,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Sakura Create",
+    "title_en": "Isshiki-san Wants to Know Love",
+    "title_ja": "一式さんは恋を知りたい。",
+    "title_romaji": "Isshiki-san wa Koi wo Shiritai."
+   },
+   {
+    "anilist_id": 207251,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
+    "mal_id": 63419,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Tatsunoko Production",
+    "title_en": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+    "title_ja": "魔入りました！入間くん if Episode of 魔フィア",
+    "title_romaji": "Mairimashita! Iruma-kun: if Episode of Mafia"
+   },
+   {
+    "anilist_id": 209661,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-zEjpDrMrMWw7.png",
+    "mal_id": 63763,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "J.C.STAFF",
+    "title_en": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
+    "title_ja": "雑用付与術師が自分の最強に気付くまで",
+    "title_romaji": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made"
+   },
+   {
+    "anilist_id": 213877,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-Qw4fKRit5DP3.jpg",
+    "mal_id": 64555,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Satelight",
+    "title_en": "MURCIÉLAGO",
+    "title_ja": "ムルシエラゴ",
+    "title_romaji": "MURCIÉLAGO"
+   },
+   {
+    "anilist_id": 206298,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206298-34NCp0hH3E1L.png",
+    "mal_id": 63326,
+    "media_type": "anime",
+    "prequel_ids": [
+     189275
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "ENGI",
+    "title_en": null,
+    "title_ja": "劇場版 メダリスト",
+    "title_romaji": "Medalist Movie"
+   },
+   {
+    "anilist_id": 210073,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210073-ZyVP60Cn7pLJ.jpg",
+    "mal_id": 63850,
+    "media_type": "anime",
+    "prequel_ids": [
+     166521
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": null,
+    "title_ja": "ゴールデンカムイ 最終章 暴走列車編",
+    "title_romaji": "Golden Kamuy: Saishuushou - Bousou Ressha-hen"
+   },
+   {
+    "anilist_id": 213052,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
+    "mal_id": 64374,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "Studio DEEN",
-    "title_en": "From Far Away",
-    "title_ja": "彼方から",
-    "title_romaji": "Kanata Kara"
+    "title_en": null,
+    "title_ja": "電撃デイジー",
+    "title_romaji": "Dengeki Daisy"
    },
    {
-    "anilist_id": 213658,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
-    "mal_id": 64505,
+    "anilist_id": 207782,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+    "mal_id": 63476,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Studio Lings",
+    "title_en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+    "title_ja": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+    "title_romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu"
+   },
+   {
+    "anilist_id": 213497,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+    "mal_id": 64467,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "project No.9",
+    "title_en": "The Fledgling Demon Lord's Starter Shop",
+    "title_ja": "すだちの魔王城",
+    "title_romaji": "Sudachi no Maoujou"
+   },
+   {
+    "anilist_id": 210199,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg",
+    "mal_id": 63885,
     "media_type": "anime",
     "prequel_ids": [
-     177634
+     166910
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Tezuka Productions",
+    "title_en": "The Fable Season 2",
+    "title_ja": "ザ・ファブル 第2期",
+    "title_romaji": "The Fable 2nd Season"
+   },
+   {
+    "anilist_id": 197095,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
+    "mal_id": 62188,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Teddy",
+    "title_en": "Mercedes and the Waning Moon",
+    "title_ja": "欠けた月のメルセデス",
+    "title_romaji": "Kaketa Tsuki no Mercedes"
+   },
+   {
+    "anilist_id": 189121,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
+    "mal_id": 61324,
+    "media_type": "anime",
+    "prequel_ids": [
+     197543
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "NICHICALINE",
+    "title_en": null,
+    "title_ja": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "title_romaji": "BanG Dream! MyGO!!!!! // Ave Mujica"
+   },
+   {
+    "anilist_id": 206798,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
+    "mal_id": 63350,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "WolfsBane",
+    "title_en": "My Sword Saint Master Is Too Cute to Live With!",
+    "title_ja": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+    "title_romaji": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu"
+   },
+   {
+    "anilist_id": 187303,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
+    "mal_id": 61135,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Tatsunoko Production",
+    "title_en": "Giant Ojosama",
+    "title_ja": "ジャイアントお嬢様",
+    "title_romaji": "Giant Ojou-sama"
+   },
+   {
+    "anilist_id": 174427,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+    "mal_id": 57990,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Acca effe",
+    "title_en": null,
+    "title_ja": "ゾンビのあふれた世界で俺だけが襲われない",
+    "title_romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+   },
+   {
+    "anilist_id": 194030,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
+    "mal_id": 61756,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Zero-G",
+    "title_en": "Gacha Girl Corps",
+    "title_ja": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+    "title_romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero"
+   },
+   {
+    "anilist_id": 202282,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+    "mal_id": 60348,
+    "media_type": "anime",
+    "prequel_ids": [
+     140291
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Yumeta Company",
+    "title_en": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+    "title_ja": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」",
+    "title_romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW"
+   },
+   {
+    "anilist_id": 198728,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
+    "mal_id": 62483,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Live2D Creative Studio",
+    "title_en": "Inherit the Winds",
+    "title_ja": "風を継ぐもの",
+    "title_romaji": "Kaze wo Tsugumono"
+   },
+   {
+    "anilist_id": 199590,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-bqlV0VQajBkN.jpg",
+    "mal_id": 62605,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Maho Film",
+    "title_en": "Tales of Matsurika: The Girl Who Never Forgets",
+    "title_ja": "茉莉花官吏伝",
+    "title_romaji": "Matsurika Kanriden"
+   },
+   {
+    "anilist_id": 209221,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
+    "mal_id": 63730,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Studio DEEN",
+    "title_en": "Multi-mind Mayhem",
+    "title_ja": "異世界転生騒動記",
+    "title_romaji": "Isekai Tensei Soudouki"
+   },
+   {
+    "anilist_id": 205430,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
+    "mal_id": 63256,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Studio Palette",
+    "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+    "title_ja": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+    "title_romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru"
+   },
+   {
+    "anilist_id": 217011,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
+    "mal_id": 65025,
+    "media_type": "anime",
+    "prequel_ids": [
+     186863
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "OLM",
-    "title_en": "Ace of the Diamond act II -Second Season-",
-    "title_ja": "ダイヤのA actⅡ -Second Season- 第2クール",
-    "title_romaji": "Diamond no Ace act II: Second Season Part 2"
+    "title_en": "The Cat and the Dragon Season 2",
+    "title_ja": "猫と竜 第2期",
+    "title_romaji": "Neko to Ryuu 2nd Season"
    },
    {
-    "anilist_id": 199426,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
-    "mal_id": 62590,
+    "anilist_id": 211258,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
+    "mal_id": 63998,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "YANCHESTER",
+    "title_en": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+    "title_ja": "アラフォー賢者の異世界生活日記",
+    "title_romaji": "Arafou Kenja no Isekai Seikatsu Nikki"
+   },
+   {
+    "anilist_id": 210309,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210309-Wpu4ENxifjA2.jpg",
+    "mal_id": 48832,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": null,
+    "title_ja": "CHERRY AND VIRGIN",
+    "title_romaji": "CHERRY AND VIRGIN"
+   },
+   {
+    "anilist_id": 214055,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
+    "mal_id": 64608,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Akatsuki",
+    "title_en": null,
+    "title_ja": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+    "title_romaji": "Toratsugumi: Tsugumi Project"
+   },
+   {
+    "anilist_id": 214049,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
+    "mal_id": 64600,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "J.C.STAFF",
+    "title_en": "Wound & Bandage",
+    "title_ja": "傷口と包帯",
+    "title_romaji": "Kizuguchi to Houtai"
+   },
+   {
+    "anilist_id": 214461,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214461-CDL87KmAgfe8.png",
+    "mal_id": 64665,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Tsumugi Akita Anime Lab",
+    "title_en": "Because I, the True Saint, was Banished, that Country is Done For!",
+    "title_ja": "真の聖女である私は追放されました。だからこの国はもう終わりです",
+    "title_romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu"
+   },
+   {
+    "anilist_id": 209224,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209224-yaEd8jRwXT7R.png",
+    "mal_id": 63706,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Studio Massket",
+    "title_en": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
+    "title_ja": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
+    "title_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru"
+   },
+   {
+    "anilist_id": 199337,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
+    "mal_id": 62580,
     "media_type": "anime",
     "prequel_ids": [
-     184034
+     177476
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Bridge",
-    "title_en": "HOTEL INHUMANS Season 2",
-    "title_ja": "ホテル・インヒューマンズ 第2期",
-    "title_romaji": "Hotel Inhumans 2nd Season"
+    "studio": "WIT STUDIO",
+    "title_en": null,
+    "title_ja": "真•侍伝 YAIBA 第二期",
+    "title_romaji": "Shin Samurai-den YAIBA 2"
    },
    {
-    "anilist_id": 215835,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
-    "mal_id": 64867,
+    "anilist_id": 207328,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207328-IukfCTafnp3u.jpg",
+    "mal_id": 63424,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Studio elle",
+    "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+    "title_ja": "悠久の愚者アズリーの、賢者のすゝめ",
+    "title_romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume"
+   },
+   {
+    "anilist_id": 219621,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
+    "mal_id": 65326,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Raiose",
+    "title_en": "Booty Royale: Never Go Down Without a Fight!",
+    "title_ja": "はぐれアイドル 地獄変",
+    "title_romaji": "Hagure Idol: Jigoku-hen"
+   },
+   {
+    "anilist_id": 188546,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188546-D7i6uOvfGD9p.jpg",
+    "mal_id": 61282,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Studio Hibari",
+    "title_en": "Yu-ni and Me!",
+    "title_ja": "俺と悠兄！",
+    "title_romaji": "Ore to Yuu-nii!"
+   },
+   {
+    "anilist_id": 185697,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
+    "mal_id": 60549,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Yokohama Animation Lab",
+    "title_en": "ARCANADEA",
+    "title_ja": "アルカナディア",
+    "title_romaji": "ARCANADEA"
+   },
+   {
+    "anilist_id": 214969,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
+    "mal_id": 64782,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "BENTEN Film",
+    "title_en": "Red Riding Hood: A Detective Story",
+    "title_ja": "赤ずきん、旅の途中で死体と出会う。",
+    "title_romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau."
+   },
+   {
+    "anilist_id": 211070,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
+    "mal_id": 63970,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "EMT Squared",
+    "title_en": null,
+    "title_ja": "ペンと手錠と事実婚",
+    "title_romaji": "Pen to Wappa to Jijitsukon"
+   },
+   {
+    "anilist_id": 217433,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-VXjZRnGfZLE6.jpg",
+    "mal_id": 65078,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Qzil.la",
+    "title_en": null,
+    "title_ja": "メラ×デス 死神と僕の異常な恋",
+    "title_romaji": "Mera×Death: Shinigami to Boku no Ijou na Koi"
+   },
+   {
+    "anilist_id": 219866,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219866-c3SfrQJC1B4c.png",
+    "mal_id": 65437,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Imageworks Studio",
+    "title_en": null,
+    "title_ja": "異世界道楽に飽きたら",
+    "title_romaji": "Isekai Douraku ni Akitara"
+   },
+   {
+    "anilist_id": 210157,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210157-imNeWrCSUsez.jpg",
+    "mal_id": 63851,
     "media_type": "anime",
     "prequel_ids": [
-     191689
+     194167
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "AtoriE",
+    "studio": "Sublimation",
     "title_en": null,
-    "title_ja": "うまゆるふるげ〜と!",
-    "title_romaji": "Umayuru: Full Gate!"
+    "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+    "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club"
    },
    {
-    "anilist_id": 187990,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png",
-    "mal_id": 63818,
+    "anilist_id": 219618,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219618-UXxjFAtf3MNt.jpg",
+    "mal_id": 65325,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Bandai Namco Pictures",
-    "title_en": "Battle Spirits [Re] Zekkai No Ku",
-    "title_ja": "Battle Spirits [Re] 絶界の空",
-    "title_romaji": "Battle Spirits [Re] Zekkai no Kuu"
+    "studio": "Studio Houkiboshi",
+    "title_en": "He Does a Body Good",
+    "title_ja": "カラダにイイ男",
+    "title_romaji": "Karada ni Ii Otoko"
    },
    {
-    "anilist_id": 216557,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216557-b72dAqbVEDO7.jpg",
-    "mal_id": 63157,
+    "anilist_id": 183692,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183692-DjWG6dp2JVE6.jpg",
+    "mal_id": 60230,
     "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Bandai Namco Pictures",
-    "title_en": "KERORO☆",
-    "title_ja": "ケロロ軍曹☆",
-    "title_romaji": "Keroro Gunsou☆"
+    "prequel_ids": [
+     94,
+     1241
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [
+     134761
+    ],
+    "studio": "Sunrise",
+    "title_en": "Mobile Suit Gundam SEED FREEDOM ZERO",
+    "title_ja": "機動戦士ガンダムSEED FREEDOM ZERO",
+    "title_romaji": "Kidou Senshi Gundam SEED FREEDOM ZERO"
    },
    {
-    "anilist_id": 194207,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194207-7n4M6jOwLdcF.jpg",
-    "mal_id": 62039,
+    "anilist_id": 221732,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221732-FHIZ7WIQZ2Su.jpg",
+    "mal_id": 66010,
     "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "prequel_ids": [
+     204011
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Shin-Ei Animation",
+    "studio": null,
     "title_en": null,
-    "title_ja": "パンどろぼう",
-    "title_romaji": "Pan Dorobou"
+    "title_ja": "PSYREN -サイレン-  影虎奪還編",
+    "title_romaji": "PSYЯEN: Kagetora Dakkan-hen"
    },
    {
-    "anilist_id": 218217,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218217-crIGlnQDg0bJ.png",
-    "mal_id": 65169,
+    "anilist_id": 203116,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203116-d21HYBfgobvp.png",
+    "mal_id": null,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Frontier Works",
-    "title_en": "I’m Dating a Dark Summoner Omake Shorts",
-    "title_ja": "JKダークサモナーとデキ……ていない!?",
-    "title_romaji": "JK Dark Summoner to Deki......Teinai!?"
-   },
-   {
-    "anilist_id": 216171,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216171-IhhbG5GAio2C.png",
-    "mal_id": 64899,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Studio 1st",
+    "studio": "PIERROT FILMS",
     "title_en": null,
-    "title_ja": "真面目なキミにハマるカラダ THE ANIMATION",
-    "title_romaji": "Majime na Kimi ni Hamaru Karada THE ANIMATION"
+    "title_ja": "カリスマ",
+    "title_romaji": "Charisma"
    },
    {
-    "anilist_id": 218938,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218938-i29Q90gbQcZQ.png",
-    "mal_id": 65184,
+    "anilist_id": 186603,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186603-k8UXYXV2a5CU.jpg",
+    "mal_id": 60160,
     "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "prequel_ids": [
+     183384
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "NOKID",
+    "studio": "Sunrise",
     "title_en": null,
-    "title_ja": "ホタルの嫁入り ちょいたし",
-    "title_romaji": "Hotaru no Yomeiri: Choitashi"
+    "title_ja": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章",
+    "title_romaji": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen Saishuushou"
    },
    {
-    "anilist_id": 216926,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216926-FDFaH12RueCw.png",
-    "mal_id": 65038,
+    "anilist_id": 213498,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-8cGkVASJBcAL.jpg",
+    "mal_id": 64466,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "J.C.STAFF",
+    "title_en": null,
+    "title_ja": "鍋に弾丸を受けながら",
+    "title_romaji": "Nabe ni Dangan wo Ukenagara"
+   },
+   {
+    "anilist_id": 185699,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185699-LBNuYhvjYoHB.jpg",
+    "mal_id": 60555,
+    "media_type": "anime",
+    "prequel_ids": [
+     170998
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "E&H Production",
+    "title_en": null,
+    "title_ja": "ラーメン赤猫 其の二",
+    "title_romaji": "Ramen Aka Neko: Sono ni"
+   },
+   {
+    "anilist_id": 213987,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213987-rPrDDLZsbZjD.jpg",
+    "mal_id": 64584,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": null,
+    "title_ja": "黑白双龙",
+    "title_romaji": "Hei Bai"
+   },
+   {
+    "anilist_id": 220286,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220286-7WsyFqfkLOz6.jpg",
+    "mal_id": 65548,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Toei Animation",
+    "title_en": null,
+    "title_ja": "ファンたじっくプリキュア！",
+    "title_romaji": "FUNtasic Precure!"
+   },
+   {
+    "anilist_id": 205907,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205907-kwoIib8HTf1r.jpg",
+    "mal_id": 59637,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "D.ROCK-ART",
+    "title_en": "Huo Wang",
+    "title_ja": "火旺",
+    "title_romaji": "Huo Wang"
+   },
+   {
+    "anilist_id": 216404,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216404-FnJwb9h3Bn0Y.jpg",
+    "mal_id": 64906,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Imageworks Studio",
+    "title_en": null,
+    "title_ja": "アオハル・ワンスモア",
+    "title_romaji": "Aoharu Once More"
+   },
+   {
+    "anilist_id": 217008,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217008-F5nigq5dj2hI.png",
+    "mal_id": 65053,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "SynergySP",
+    "title_en": "Shin Oishinbo",
+    "title_ja": "新 美味しんぼ",
+    "title_romaji": "Shin Oishinbo"
+   },
+   {
+    "anilist_id": 203141,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-g8Yi5csVnER2.jpg",
+    "mal_id": 63035,
+    "media_type": "anime",
+    "prequel_ids": [
+     185584
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Fanworks",
+    "title_en": null,
+    "title_ja": "えぶりでいホスト Season2",
+    "title_romaji": "Everyday Host Season 2"
+   },
+   {
+    "anilist_id": 220346,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220346-a7z9jhs0mHrW.png",
+    "mal_id": 65567,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "T-REX",
     "title_en": null,
-    "title_ja": "お隣の贄",
-    "title_romaji": "Otonari no Nie"
+    "title_ja": "オタク友達とのセックスは最高に気持ちいい THE ANIMATION",
+    "title_romaji": "Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii THE ANIMATION"
    },
    {
-    "anilist_id": 217009,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217009-jcuGzZxbNDQo.png",
-    "mal_id": 65035,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Seven",
-    "title_en": null,
-    "title_ja": "ギャルズフィクション THE ANIMATION",
-    "title_romaji": "Gals Fiction THE ANIMATION"
-   },
-   {
-    "anilist_id": 214974,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214974-fM9q0ki7fCVl.jpg",
-    "mal_id": 62218,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Soyep",
-    "title_en": "The Guardian of Daxia",
-    "title_ja": "大夏守墓人",
-    "title_romaji": "Da Xia Shou Mu Ren"
-   },
-   {
-    "anilist_id": 215989,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215989-jXzvgQ6QVAhj.png",
-    "mal_id": 64884,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Suzuki Mirano petit",
-    "title_en": null,
-    "title_ja": "堕ちるパート妻 年下男との情事に溺れた果てに…",
-    "title_romaji": "Ochiru Part Tsuma - Toshishita Otoko to no Jouji ni Oboreta Hate ni..."
-   },
-   {
-    "anilist_id": 209709,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209709-Wz8BKL1fm5MC.png",
-    "mal_id": 63901,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Lesprit",
-    "title_en": null,
-    "title_ja": "しろたん",
-    "title_romaji": "Sirotan"
-   },
-   {
-    "anilist_id": 208367,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208367-qWKRaOpokGoG.jpg",
-    "mal_id": 64848,
+    "anilist_id": 212653,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212653-eRPfWpO72vzm.jpg",
+    "mal_id": null,
     "media_type": "anime",
     "prequel_ids": [
-     187508
+     212652
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "J.C.STAFF",
     "title_en": null,
-    "title_ja": "Duel Masters LOST ～断罪の少年～",
-    "title_romaji": "Duel Masters LOST: Danzai no Shounen"
+    "title_ja": "機動警察パトレイバー EZY File 3",
+    "title_romaji": "Kidou Keisatsu Patlabor EZY File 3"
    },
    {
-    "anilist_id": 214443,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214443-0xrurj3XnjFD.png",
-    "mal_id": null,
+    "anilist_id": 220422,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220422-82UpI3c4CIPS.jpg",
+    "mal_id": 65584,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Nur",
-    "title_en": null,
-    "title_ja": "ヒトリ妻",
-    "title_romaji": "Hitori Tsuma"
-   },
-   {
-    "anilist_id": 206215,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206215-bmriRWFtSSo0.jpg",
-    "mal_id": 62717,
-    "media_type": "anime",
-    "prequel_ids": [
-     202660
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Motion Magic",
-    "title_en": null,
-    "title_ja": "武动乾坤 第7季",
-    "title_romaji": "Wu Dong Qiankun 7"
-   },
-   {
-    "anilist_id": 215527,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215527-OggEWJJVg8pI.png",
-    "mal_id": 64823,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": null,
-    "title_en": null,
-    "title_ja": "夏日 The Animation",
-    "title_romaji": "Kajitsu The Animation"
-   },
-   {
-    "anilist_id": 216617,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216617-EfEXreUg9Zn4.png",
-    "mal_id": 65020,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": null,
-    "title_en": null,
-    "title_ja": "ふたなり神社は乙女おチ○ポ相談所",
-    "title_romaji": "Futanari Jinja wa Otome Ochinpo Soudansho"
-   },
-   {
-    "anilist_id": 216620,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216620-gmh5YqN85UQn.jpg",
-    "mal_id": 62734,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Motion Magic",
-    "title_en": "Spiritual Realm Walker",
-    "title_ja": "灵境行者",
-    "title_romaji": "Lingjing Xingzhe"
-   },
-   {
-    "anilist_id": 217459,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217459-Ndh8043V6SLZ.png",
-    "mal_id": 65117,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Nur",
-    "title_en": null,
-    "title_ja": "姉モネ",
-    "title_romaji": "Anemone"
-   },
-   {
-    "anilist_id": 217941,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217941-mKLQabW8POTj.png",
-    "mal_id": 65234,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [
-     220969
-    ],
-    "studio": null,
-    "title_en": null,
-    "title_ja": "人妻と寝取られ旅行 上巻 初めての寝取られ",
-    "title_romaji": "Hitozuma to Netorare Ryokou Jou: Hajimete no Netorare"
-   },
-   {
-    "anilist_id": 217458,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217458-4UzRLv5prn2x.png",
-    "mal_id": 65116,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Majin petit",
-    "title_en": null,
-    "title_ja": "悪霊退散！おねが～い！色神様",
-    "title_romaji": "Akuryou Taisan! Onegai! Shikigami-sama"
-   },
-   {
-    "anilist_id": 213298,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213298-ymB1Sw0yDZ0Y.jpg",
-    "mal_id": 64430,
-    "media_type": "anime",
-    "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "Imagica Infos",
     "title_en": null,
-    "title_ja": "ゆるゆる図鑑",
-    "title_romaji": "Yuruyuru Zukan"
+    "title_ja": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+    "title_romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta"
    },
    {
-    "anilist_id": 220171,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220171-4uKHYiPstQ0t.jpg",
-    "mal_id": 59953,
-    "media_type": "anime",
-    "prequel_ids": [
-     211181
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Sparkly Key Animation",
-    "title_en": null,
-    "title_ja": "牧神记5",
-    "title_romaji": "Mu Shen Ji 5"
-   },
-   {
-    "anilist_id": 207217,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207217-IxKfwpEZZzLh.png",
-    "mal_id": 65079,
-    "media_type": "anime",
-    "prequel_ids": [
-     159455
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Studio Nanahoshi",
-    "title_en": "Delivery Kitten Unyan (2026)",
-    "title_ja": "子猫の配達員うーにゃん (2026)",
-    "title_romaji": "Koneko no Haitatsuin Uunyan (2026)"
-   },
-   {
-    "anilist_id": 214593,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214593-WZ0HaPSRae2E.png",
-    "mal_id": 64717,
+    "anilist_id": 219063,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219063-6IwmvXup3Em5.png",
+    "mal_id": 63598,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Actas",
+    "title_en": null,
+    "title_ja": "ガールズ＆パンツァー もっとらぶらぶ作戦です！ ミニアニメ",
+    "title_romaji": "Girls und Panzer: Motto Love Love Sakusen desu! Mini Anime"
+   },
+   {
+    "anilist_id": 213814,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213814-nBNN9ikMHj9Y.png",
+    "mal_id": 64541,
+    "media_type": "anime",
+    "prequel_ids": [
+     98542
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Bandai Namco Pictures",
+    "title_en": null,
+    "title_ja": "アイカツスターズ！ ～星々のProgress～",
+    "title_romaji": "Aikatsu Stars!: Hoshiboshi no Progress"
+   },
+   {
+    "anilist_id": 214537,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214537-iwCVAJaviFw2.png",
+    "mal_id": 65644,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Kinema Citrus",
+    "title_en": null,
+    "title_ja": "カードファイト!! ヴァンガード ベールリフト",
+    "title_romaji": "Cardfight!! Vanguard Veil Lift"
+   },
+   {
+    "anilist_id": 202846,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202846-FI5xpQsZJplm.png",
+    "mal_id": 62958,
+    "media_type": "anime",
+    "prequel_ids": [
+     185723
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "L² Studio",
+    "title_en": "RAKSHASA STREET 5",
+    "title_ja": "镇魂街 第五季",
+    "title_romaji": "Zhen Hun Jie 5"
+   },
+   {
+    "anilist_id": 219080,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219080-PKzQ2EgMi9c8.png",
+    "mal_id": 65281,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Shion",
+    "title_en": null,
+    "title_ja": "田舎の人妻たち The Animation",
+    "title_romaji": "Inaka no Hitozuma-tachi The Animation"
+   },
+   {
+    "anilist_id": 168102,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168102-wtI0o8nmm6bn.jpg",
+    "mal_id": null,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Qiyuan Yinghua",
+    "title_en": "Star Gate",
+    "title_ja": "星门",
+    "title_romaji": "Xing Men"
+   },
+   {
+    "anilist_id": 218798,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218798-evEmz6NgJ29K.png",
+    "mal_id": 65270,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Majin petit",
+    "title_en": null,
+    "title_ja": "賢者タイムのスッキリ人妻冒険記",
+    "title_romaji": "Kenja Time no Sukkiri Hitozuma Bouken-ki!"
+   },
+   {
+    "anilist_id": 214973,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214973-KBWQ0gFtXs3I.png",
+    "mal_id": 65803,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "WIT STUDIO",
+    "title_en": null,
+    "title_ja": "PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
+    "title_romaji": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?"
+   },
+   {
+    "anilist_id": 173334,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-7kxhUOxwuu3U.jpg",
+    "mal_id": 57821,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": "Fanworks",
-    "title_en": "YU-SANCHi! from YU-HACHi",
-    "title_ja": "ゆうさんち！from 遊ハち",
-    "title_romaji": "Yuusanchi! from Yuuhachi"
+    "title_en": "Wanpaku! Touken Ranbu",
+    "title_ja": "わんぱく！刀剣乱舞",
+    "title_romaji": "Wanpaku! Touken Ranbu"
    },
    {
-    "anilist_id": 217624,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217624-Cwkze5dZ5txL.jpg",
-    "mal_id": 65095,
-    "media_type": "anime",
-    "prequel_ids": [
-     209541
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "IKIF+",
-    "title_en": null,
-    "title_ja": "ぷちきゅあ～Precure Fairies～ シーズン4",
-    "title_romaji": "PetitCure: Precure Fairies Season 4"
-   },
-   {
-    "anilist_id": 218011,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218011-dPgr1MlfSuhH.jpg",
-    "mal_id": 64028,
+    "anilist_id": 212960,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212960-0gVtxmjlT5s1.jpg",
+    "mal_id": 65569,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Akatsuki Media Studio",
-    "title_en": "Raccoon Dog & Fox",
-    "title_ja": "タヌキとキツネ",
-    "title_romaji": "Tanuki to Kitsune (TV)"
+    "studio": "NewGeneration",
+    "title_en": null,
+    "title_ja": "校内で一番可愛くて一番おっぱいがデカくて一番オカズにされてる一番スケベな江藤さん",
+    "title_romaji": "Kounai de Ichiban Kawaikute Ichiban Oppai ga Dekakute Ichiban Okazu ni Sareteru Ichiban Sukebe na Etou-san"
    },
    {
-    "anilist_id": 217628,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217628-S1xDISniFmdM.jpg",
+    "anilist_id": 220211,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220211-LMByqn1SPygb.png",
+    "mal_id": 65529,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Wonder Cat Animation",
+    "title_en": "Three-Body Animated Anthology: Parallel Realms",
+    "title_ja": "三体短篇集: 平行之境",
+    "title_romaji": "San Ti Duan Pian Ji: Ping Xing Zhi Jing"
+   },
+   {
+    "anilist_id": 215695,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215695-yMA5eRI5lz9f.png",
+    "mal_id": 64746,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "dwarf",
+    "title_en": null,
+    "title_ja": "こまどり モフモフパレード",
+    "title_romaji": "Komadori Mofmof Parade"
+   },
+   {
+    "anilist_id": 219237,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219237-D8kW2FjgwLYD.png",
     "mal_id": null,
     "media_type": "anime",
     "prequel_ids": [
-     199363
+     163363
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Foch",
+    "studio": "Tatsunoko Production",
     "title_en": null,
-    "title_ja": "完美世界 第七季",
-    "title_romaji": "Wanmei Shijie 7"
+    "title_ja": "ポールプリンセス!! -Croix du Nord-",
+    "title_romaji": "Pole Princess!!: Croix du Nord"
    },
    {
-    "anilist_id": 215298,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215298-dmnWcWdSH1B5.png",
-    "mal_id": null,
+    "anilist_id": 218771,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218771-E2UxDYr3N8f8.png",
+    "mal_id": 65269,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
     "studio": null,
-    "title_en": "Allure of the Warring Goddess",
-    "title_ja": "傲风",
-    "title_romaji": "Aofeng"
-   },
-   {
-    "anilist_id": 214968,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214968-rrPSP2nKF40C.jpg",
-    "mal_id": 64789,
-    "media_type": "anime",
-    "prequel_ids": [
-     198411
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "Creadom8",
     "title_en": null,
-    "title_ja": "ねずみくんのチョッキ (TV) 第2期",
-    "title_romaji": "Nezumi-kun no Chokki (TV) 2nd Season"
+    "title_ja": "ママぼっくい",
+    "title_romaji": "Mama Bokkui"
    },
    {
-    "anilist_id": 216860,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216860-ghfSopHbPVNa.png",
-    "mal_id": null,
-    "media_type": "anime",
-    "prequel_ids": [
-     188653
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "sequel_ids": [],
-    "studio": "OLM",
-    "title_en": null,
-    "title_ja": "ぷにるんず ぷに４",
-    "title_romaji": "Punirunes Puni 4"
-   },
-   {
-    "anilist_id": 217787,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
-    "mal_id": 65466,
+    "anilist_id": 122510,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx122510-DJKXCRJcpxdF.jpg",
+    "mal_id": 62740,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "MOZU STUDIOS",
-    "title_en": null,
-    "title_ja": "ポップパップポルターズ",
-    "title_romaji": "Pop Pap Polters"
+    "studio": "Build Dream",
+    "title_en": "Warriors Brisk in Snow",
+    "title_ja": "雪中悍刀行",
+    "title_romaji": "Xue Zhong Han Dao Xíng"
    },
    {
-    "anilist_id": 217577,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217577-bYfoFScj9Pwi.jpg",
-    "mal_id": 65007,
+    "anilist_id": 206283,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206283-pvaO7h1CYzpr.jpg",
+    "mal_id": 62945,
+    "media_type": "anime",
+    "prequel_ids": [
+     141857
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": "The First Order 2",
+    "title_ja": "第一序列2",
+    "title_romaji": "Diyi Xulie 2"
+   },
+   {
+    "anilist_id": 220974,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220974-aFROTtp7Ip85.png",
+    "mal_id": 65739,
     "media_type": "anime",
     "prequel_ids": [],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "Studio Nanahoshi",
+    "studio": null,
     "title_en": null,
-    "title_ja": "マゼンチュ",
-    "title_romaji": "Mazenchu"
+    "title_ja": "水泳部カノジョは貸出中",
+    "title_romaji": "Suieibu Kanojo wa Kashidashi-chuu."
    },
    {
-    "anilist_id": 218679,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218679-6nkG8AEtf0UZ.png",
+    "anilist_id": 220266,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220266-XySL4gxlSeSI.png",
+    "mal_id": 65566,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Collaboration Works petit",
+    "title_en": null,
+    "title_ja": "人妻オナペット幸乃さん　町内会温泉旅行全裸バスガイド",
+    "title_romaji": "Hitozuma OnaPet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!"
+   },
+   {
+    "anilist_id": 220969,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220969-dUC8AO55NlRG.png",
     "mal_id": null,
     "media_type": "anime",
     "prequel_ids": [
-     199603
+     217941
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "SAMG Animation",
+    "studio": null,
     "title_en": null,
-    "title_ja": "쥬얼스타 캐치! 티니핑",
-    "title_romaji": "Jewel Star Catch! Tiniping"
+    "title_ja": "人妻と寝取られ旅行 下巻 人妻が堕ちゆく夜",
+    "title_romaji": "Hitozuma to Netorare Ryokou Ge: Hitozuma ga Ochiyuku Yoru"
    },
    {
-    "anilist_id": 219507,
-    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219507-6cmKGZsdXrcc.jpg",
+    "anilist_id": 214872,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214872-xQXr4LwgxE95.jpg",
+    "mal_id": 62949,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": "Wonder Drug",
+    "title_ja": "良药",
+    "title_romaji": "Liangyao"
+   },
+   {
+    "anilist_id": 206272,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206272-nFrjII1DW56J.jpg",
+    "mal_id": 61563,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "CG Year",
+    "title_en": null,
+    "title_ja": "万相之王",
+    "title_romaji": "Wan Xiang Zhi Wang"
+   },
+   {
+    "anilist_id": 216858,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216858-NzPvwHTaYzID.png",
+    "mal_id": null,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Imageworks Studio",
+    "title_en": null,
+    "title_ja": "ハルとゲン ～70歳、はじめての子育て～",
+    "title_romaji": "Haru to Gen: 70-sai, Hajimete Kosodate"
+   },
+   {
+    "anilist_id": 220267,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220267-DCufBYOLtIUP.png",
+    "mal_id": null,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Nur",
+    "title_en": null,
+    "title_ja": "ナリイキ姉妹",
+    "title_romaji": "Nariiki Shimai"
+   },
+   {
+    "anilist_id": 220875,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220875-Ip8ELtWlhtkT.jpg",
+    "mal_id": 65692,
+    "media_type": "anime",
+    "prequel_ids": [
+     213359
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "ILCA",
+    "title_en": null,
+    "title_ja": "闇芝居 十八期",
+    "title_romaji": "Yami Shibai 18"
+   },
+   {
+    "anilist_id": 219505,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219505-HjkAJVkffxS9.jpg",
+    "mal_id": 65423,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Usagi.Ou",
+    "title_en": null,
+    "title_ja": "ペロペロ★スパ～クルズ",
+    "title_romaji": "Pero Pero★Sparkles"
+   },
+   {
+    "anilist_id": 221474,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221474-KfIe2IqUwc4f.png",
+    "mal_id": null,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Mousou Senka",
+    "title_en": null,
+    "title_ja": "無口で爆乳な猫系幼馴染が裏では発情ドスケベモードで俺に懐いてくるんだが！？",
+    "title_romaji": "Mukou de Bakunyuu na Neko-kei Osananajimi ga Ura de wa Hatsujou Dosukebe Mode de Ore ni Idai Natsuite Kurunda ga!?"
+   },
+   {
+    "anilist_id": 221622,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221622-yCyNyY4XnAAT.png",
+    "mal_id": null,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": null,
+    "title_ja": "種崎かおり（39）、娘の代わりに同人AVデビュー",
+    "title_romaji": "Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut"
+   },
+   {
+    "anilist_id": 221557,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221557-sk5YktezG8C2.jpg",
+    "mal_id": 65517,
+    "media_type": "anime",
+    "prequel_ids": [
+     198706
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Motion Magic",
+    "title_en": "The Great Ruler 3",
+    "title_ja": "大主宰 年番3",
+    "title_romaji": "Da Zhuzai 3"
+   },
+   {
+    "anilist_id": 220004,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220004-UI3cBUzNxndy.jpg",
+    "mal_id": null,
+    "media_type": "anime",
+    "prequel_ids": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": "Flow Entertainment",
+    "title_en": null,
+    "title_ja": "じょせまる",
+    "title_romaji": "Josemaru"
+   },
+   {
+    "anilist_id": 219924,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219924-QcWVi4SqWsXm.jpg",
+    "mal_id": 65451,
+    "media_type": "anime",
+    "prequel_ids": [
+     203146
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": null,
+    "title_ja": "あたしンちNEXT 3",
+    "title_romaji": "Atashinchi NEXT 3"
+   },
+   {
+    "anilist_id": 217129,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217129-x2C0uapG6aia.png",
     "mal_id": null,
     "media_type": "anime",
     "prequel_ids": [
-     119772
+     205116
     ],
-    "season": "FALL",
-    "season_year": 2026,
+    "season": "WINTER",
+    "season_year": 2027,
     "sequel_ids": [],
-    "studio": "ProTribe",
+    "studio": null,
     "title_en": null,
-    "title_ja": "お茶犬 ーちょびっとものがたりー",
-    "title_romaji": "Ocha-ken: Chobitto Monogatari"
+    "title_ja": "あはれ！名作くん (2027)",
+    "title_romaji": "Aware! Meisaku-kun (2027)"
+   },
+   {
+    "anilist_id": 221646,
+    "cover_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221646-25F8PAfPGyx1.jpg",
+    "mal_id": null,
+    "media_type": "anime",
+    "prequel_ids": [
+     198408
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "sequel_ids": [],
+    "studio": null,
+    "title_en": null,
+    "title_ja": "地球のラテール Season 2",
+    "title_romaji": "Chikyuu no Latair Season 2"
    }
   ]
  },
  "collector_version": "1.0.0",
  "dictionary": {
   "manifest": "dictionary/manifest.json",
-  "version": "2026-12-31"
+  "version": "2027-01-01"
  },
  "full_refresh": false,
- "generated_at": "2026-12-31T01:26:40Z",
+ "generated_at": "2027-01-01T01:45:08Z",
  "other_works": {
   "status": "ok",
   "themes": [
@@ -1474,12 +1784,12 @@
  "theme_index": {
   "manifest": "themes/manifest.json",
   "themes": 15646,
-  "version": "2026-12-31",
+  "version": "2027-01-01",
   "works": 5177
  },
  "yt_trends": {
   "error": null,
-  "fetched_at": "2026-12-31T01:26:40Z",
+  "fetched_at": "2027-01-01T01:45:08Z",
   "items": [],
   "status": "disabled"
  }
